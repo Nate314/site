@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "nathangawith-main",
+    "public": "docs",
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
