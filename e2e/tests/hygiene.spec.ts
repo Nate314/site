@@ -45,7 +45,7 @@ test.describe('console, CSP and network hygiene', () => {
     }
     const allowed = [
       'www.w3schools.com', 'stackpath.bootstrapcdn.com', 'use.fontawesome.com', 'code.jquery.com',
-      'cdnjs.cloudflare.com', 'cdn.nathangawith.com', 'img.youtube.com', 'raw.githubusercontent.com',
+      'cdnjs.cloudflare.com', 'img.youtube.com', 'raw.githubusercontent.com',
       'github-contributions-api.jogruber.de', 'fonts.googleapis.com', 'fonts.gstatic.com',
     ];
     const hosts = [...new Set(thirdParty.map((u) => new URL(u).hostname))];

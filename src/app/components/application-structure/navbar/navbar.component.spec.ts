@@ -26,7 +26,7 @@ describe("NavbarComponent", () => {
   });
 
   it("gives every entry an icon", () => {
-    expect(component.pages.every(p => /^https:\/\/cdn\.nathangawith\.com\/images\/svg\/.+\.svg$/.test(p.svg))).toBe(true);
+    expect(component.pages.every(p => /^\/assets\/images\/svg\/.+\.svg$/.test(p.svg))).toBe(true);
   });
 
   it("navigates in-app links through the router", () => {
