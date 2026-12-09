@@ -22,7 +22,6 @@
             "tsConfig": "src/tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
-              "src/CNAME",
               {
                 "glob": "**/*",
                 "input": "src/assets",
@@ -94,7 +93,6 @@
             "scripts": [],
             "assets": [
               "src/favicon.ico",
-              "src/CNAME",
               {
                 "glob": "**/*",
                 "input": "src/assets",
